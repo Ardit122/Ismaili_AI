@@ -1,0 +1,48 @@
+source,reason
+floor_01_complete_room_01_partial_room_01_pano_15_w01,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_01_partial_room_01_pano_15_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_01_partial_room_01_pano_15_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_02_partial_room_02_pano_29_w00,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_02_partial_room_02_pano_29_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_02_partial_room_02_pano_29_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_02_partial_room_02_pano_29_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_05_partial_room_05_pano_26_w00,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_05_partial_room_05_pano_26_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_05_partial_room_05_pano_26_w02,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_05_partial_room_05_pano_26_w03,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_06_pano_12_w00,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_06_partial_room_06_pano_12_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_06_pano_12_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_06_pano_12_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_06_partial_room_17_pano_8_w00,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_17_pano_8_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_17_pano_8_w02,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_06_partial_room_17_pano_8_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_06_partial_room_10_pano_17_w00,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_06_partial_room_10_pano_17_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_06_partial_room_10_pano_17_w03,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_07_partial_room_07_pano_18_w00,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_07_partial_room_07_pano_18_w02,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_07_partial_room_07_pano_18_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_08_partial_room_08_pano_31_w00,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_08_partial_room_08_pano_31_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_08_partial_room_08_pano_31_w02,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_08_partial_room_08_pano_31_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_09_partial_room_11_pano_25_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_09_partial_room_11_pano_25_w03,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_11_partial_room_14_pano_21_w01,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_11_partial_room_14_pano_21_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_11_partial_room_14_pano_21_w03,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_11_partial_room_14_pano_21_w04,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_11_partial_room_14_pano_21_w05,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_11_partial_room_14_pano_21_w06,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_11_partial_room_14_pano_21_w07,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_12_partial_room_15_pano_34_w00,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_12_partial_room_15_pano_34_w02,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_12_partial_room_15_pano_34_w03,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_12_partial_room_15_pano_34_w04,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_12_partial_room_15_pano_34_w06,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_12_partial_room_15_pano_34_w07,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_15_partial_room_19_pano_28_w00,no annotated door/window or artificial/invalid opening
+floor_01_complete_room_15_partial_room_19_pano_28_w02,wall/openings do not fit within <=105 deg HFOV
+floor_01_complete_room_15_partial_room_19_pano_28_w03,no annotated door/window or artificial/invalid opening

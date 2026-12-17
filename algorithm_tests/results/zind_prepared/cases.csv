@@ -1,0 +1,10 @@
+case,room,panorama,reference_width_m,wall_height_m,wall_area_m2,visibility
+case_001,bonus room,panos/floor_01_partial_room_01_pano_15.jpg,3.5512605930992533,2.3412442931074957,8.314368596931166,UNVERIFIED
+case_002,hallway,panos/floor_01_partial_room_10_pano_17.jpg,0.9394742868485763,2.321125295549139,2.1806375317222177,UNVERIFIED
+case_003,bedroom,panos/floor_01_partial_room_07_pano_18.jpg,2.73423383249951,2.3590721719657135,6.450254945896755,UNVERIFIED
+case_004,bedroom,panos/floor_01_partial_room_11_pano_25.jpg,3.290327782221425,2.3574916526715306,7.75692028114024,UNVERIFIED
+case_005,bedroom,panos/floor_01_partial_room_11_pano_25.jpg,3.960512968058292,2.3574916526715306,9.336876262494773,UNVERIFIED
+case_006,bathroom,panos/floor_01_partial_room_14_pano_21.jpg,2.654867334805364,2.336679795850626,6.203574861903494,UNVERIFIED
+case_007,garage,panos/floor_01_partial_room_15_pano_34.jpg,5.411258198576955,2.620861485543407,14.182158200981341,UNVERIFIED
+case_008,garage,panos/floor_01_partial_room_15_pano_34.jpg,2.1283158950938703,2.620861485543407,5.578021158521367,UNVERIFIED
+case_009,bedroom,panos/floor_01_partial_room_19_pano_28.jpg,2.8381039301552735,2.303724207528152,6.538208727379491,UNVERIFIED

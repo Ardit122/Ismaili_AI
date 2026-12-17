@@ -1,0 +1,13 @@
+﻿.venv/
+.venv313/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*backup*
+algorithm_tests/data/
+.env
+.env.*
+*.zip
+*.tar
+*.zst
